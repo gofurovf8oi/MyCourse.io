@@ -1,0 +1,13 @@
+   @import "tailwindcss";
+   html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;  
+}
+ body {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+ 
+ }
+
