@@ -12,10 +12,10 @@ function Navbar() {
         backgroundRepeat: "no-repeat",
       }}
     >
-        {/* Qorong'i overlay */}
+         
       <div className="absolute inset-0 bg-black/60"></div>
 
-      {/* Matn qismi */}
+       
       <div className="relative z-10 px-6 text-white mb-10">
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">
           Learn something new everyday.
@@ -25,7 +25,7 @@ function Navbar() {
         </h2>
       </div>
 
-      {/* Qidiruv paneli */}
+      
       <div className="absolute -bottom-12 bg-white rounded-2xl p-4 sm:p-6 md:p-8 w-[80%] max-w-5xl z-20 mx-auto left-1/2 -translate-x-1/2">
   <h3 className="text-lg sm:text-xl md:text-2xl font-semibold text-gray-900 mb-5 text-center sm:text-left">
     What do you want to learn?

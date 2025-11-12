@@ -19,7 +19,7 @@ function Section() {
         Trending Courses
       </h1>
       <div className="flex flex-col lg:flex-row gap-8 mt-10">
-  {/* Chap tomondagi katta rasm */}
+   
   <div className="relative w-full lg:w-[590px] h-[630px]">
     <img
       className="w-full h-full object-cover rounded-4xl"
@@ -27,7 +27,7 @@ function Section() {
       alt="Section_img1"
     />
 
-    {/* faqat usti qorayadi */}
+     
     <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent rounded-4xl"></div>
 
     {/* yozuv */}
@@ -39,7 +39,7 @@ function Section() {
     </div>
   </div>
 
-  {/* O'ng tomondagi 4ta kurs kartalari */}
+   
   <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-6">
     {/* Karta 1 */}
     <div className="relative bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
@@ -212,7 +212,7 @@ function Section() {
     Upcoming Webinar 
   </h5>
   <div className="  mt-10 gap-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4">
-    {/* Karta 1 */}
+    
     <div className="relative bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
       <div className="relative">
         <img
@@ -253,7 +253,7 @@ function Section() {
       </div>
     </div>
 
-    {/* Karta 2 */}
+    
     <div className="relative bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
       <div className="relative">
         <img
@@ -294,7 +294,7 @@ function Section() {
       </div>
     </div>
 
-    {/* Karta 3 */}
+    
     <div className="relative bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
       <div className="relative">
         <img
@@ -335,7 +335,7 @@ function Section() {
       </div>
     </div>
 
-    {/* Karta 4 */}
+   
     <div className="relative bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
       <div className="relative">
         <img

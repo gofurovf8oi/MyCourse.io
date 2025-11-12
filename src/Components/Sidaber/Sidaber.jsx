@@ -11,12 +11,12 @@ import { FaRegStarHalfStroke } from "react-icons/fa6";
 function Sidaber() {
   return (
     <div className="max-w-[1440px] mx-auto mt-32 px-4 sm:px-6 lg:px-10">
-      {/* TITLE */}
+    
       <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-gray-900 text-center">
         Browse Our Top Courses
       </h1>
 
-      {/* CATEGORIES */}
+     
       <div className="flex flex-wrap justify-center gap-3 sm:gap-5 pt-5">
         <h2 className="text-gray-700 relative group px-3 py-2 rounded-lg font-medium tracking-wide transition-all duration-300 hover:text-blue-600 whitespace-nowrap">
           Design
@@ -40,9 +40,9 @@ function Sidaber() {
         </h2>
       </div>
 
-      {/* COURSE CARDS */}
+     
       <div className="flex flex-wrap justify-center gap-6 mt-10">
-        {/* CARD 1 */}
+         
         <div className="relative w-full sm:w-[48%] md:w-[315px] bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
           <div className="relative">
             <img
@@ -87,7 +87,7 @@ function Sidaber() {
           </div>
         </div>
 
-        {/* CARD 2 */}
+        
         <div className="relative w-full sm:w-[48%] md:w-[315px] bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
           <div className="relative">
             <img
@@ -132,7 +132,7 @@ function Sidaber() {
           </div>
         </div>
 
-        {/* CARD 3 */}
+        
         <div className="relative w-full sm:w-[48%] md:w-[315px] bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
           <div className="relative">
             <img
@@ -177,7 +177,7 @@ function Sidaber() {
           </div>
         </div>
 
-        {/* CARD 4 */}
+        
         <div className="relative w-full sm:w-[48%] md:w-[315px] bg-white rounded-3xl p-3 shadow-md hover:shadow-xl transition">
           <div className="relative">
             <img
@@ -223,7 +223,7 @@ function Sidaber() {
         </div>
       </div>
 
-      {/* JOIN SECTION */}
+      
       <div className="flex flex-col lg:flex-row justify-between items-center bg-[#21001a] rounded-2xl mt-14 overflow-hidden">
         <div className="space-y-4 p-10 ">
           <h5 className="text-2xl sm:text-3xl lg:text-4xl text-white font-bold">

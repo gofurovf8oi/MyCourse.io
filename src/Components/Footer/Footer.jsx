@@ -1,20 +1,20 @@
 import React from "react";
-import { FaFacebookF, FaInstagram, FaTwitter } from "react-icons/fa";
-import Header_logo from "../Header/images/Header_logo.png"
+import { FaTwitter, FaInstagram, FaFacebookF } from "react-icons/fa";
+import Header_logo from "../Header/images/Header_logo.png"; // kerakli yo‘lni to‘g‘rila
+
 function Footer() {
   return (
-    
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
-        <div className="bg-[#1B1B1B] text-gray-300 p-10">
-
-         
-        {/* Yuqori qism */}
+    <div className="w-full bg-[#1B1B1B] text-gray-300 ">
+      {/* Kontent konteyneri */}
+      <div className="max-w-[1440px] mx-auto p-10">
+        {/* Ustki bo‘lim (logo + linklar) */}
         <div className="grid md:grid-cols-4 sm:grid-cols-2 grid-cols-1 gap-8 mb-8">
+          
           {/* Logo */}
-        <div className="flex items-center">
-                <img className="w-[50px] h-[50px] mr-2" src={Header_logo} alt="Header_logo" />
-                <h1 className="text-xl font-extrabold text-white">MyCourse.io</h1>
-              </div>
+          <div className="flex items-center">
+            <img className="w-[50px] h-[50px] mr-2" src={Header_logo} alt="Header_logo" />
+            <h1 className="text-xl font-extrabold text-white">MyCourse.io</h1>
+          </div>
 
           {/* 1-ustun */}
           <div>
@@ -45,12 +45,12 @@ function Footer() {
           </div>
         </div>
 
-        {/* Pastki qism */}
+        {/* Pastki bo‘lim (copy + icons) */}
         <div className="flex flex-col sm:flex-row justify-between items-center border-t border-gray-700 pt-5">
           <p className="text-sm text-gray-400">
             © MyCourse.io 2024, All Rights Reserved
           </p>
-          <div className="flex gap-4 mt-3 sm:mt-0">
+          <div className="flex gap-4 mt-3 sm:mt-0 text-lg">
             <FaTwitter className="hover:text-white cursor-pointer" />
             <FaInstagram className="hover:text-white cursor-pointer" />
             <FaFacebookF className="hover:text-white cursor-pointer" />
